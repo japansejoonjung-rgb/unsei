@@ -1,0 +1,6 @@
+{
+  "name": "Fortune & Saju App",
+  "description": "A sleek, kawaii fortune-telling app featuring daily fortune scores, free readings, tarot card draws, compatibility tests, and deep Saju analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
